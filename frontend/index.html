@@ -1,0 +1,83 @@
+<html lang="en">
+<head>
+
+<title>Hospital Management System</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
+<script src="https://unpkg.com/vue-router@3.5.4/dist/vue-router.js"></script>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- CSS -->
+<link rel="stylesheet" href="/static/css/styles.css">
+
+</head>
+
+<body>
+
+<div id="app">
+  <router-view></router-view>
+</div>
+
+<!-- Components -->
+<script src="/static/components/Navbar.js"></script>
+
+<!-- Pages -->
+<script src="/static/pages/HomePage.js"></script>
+<script src="/static/pages/AdminLogin.js"></script>
+<script src="/static/pages/DoctorLogin.js"></script>
+<script src="/static/pages/PatientLogin.js"></script>
+<script src="/static/pages/PatientRegister.js"></script>
+
+<script src="/static/pages/AdminDashboard.js"></script>
+<script src="/static/pages/AdminAddDoctor.js"></script>
+<script src="/static/pages/AdminAddDepartment.js">  </script>
+<script src="/static/pages/AdminSearch.js"></script>
+<script src="/static/pages/AdminDepartments.js"></script>
+<script src="/static/pages/AdminEditDepartment.js"></script>
+<script src="/static/pages/AdminDoctors.js"></script>
+<script src="/static/pages/AdminViewDoctor.js"></script>
+<script src="/static/pages/AdminEditDoctor.js"></script>
+<script src="/static/pages/AdminPatients.js"></script>
+<script src="/static/pages/AdminViewPatient.js"></script>
+<script src="/static/pages/AdminAppointments.js"></script>
+<script src="/static/pages/AdminPatientHistory.js"></script>
+<script src="/static/pages/AdminAppointmentHistory.js"></script>
+
+<script src="/static/pages/DoctorDashboard.js"></script>
+<script src="/static/pages/DoctorAvailability.js"></script>
+<script src="/static/pages/DoctorPatientHistory.js"></script>
+<script src="/static/pages/DoctorAppointments.js"></script>
+<script src="/static/pages/DoctorProvideDiagnosis.js"></script>
+<script src="/static/pages/DoctorAppointmentHistory.js"></script>
+
+<script src="/static/pages/PatientDashboard.js"></script>
+<script src="/static/pages/PatientProfile.js"></script>
+<script src="/static/pages/PatientHistory.js"></script>
+<script src="/static/pages/PatientSearchDoctors.js"></script>
+<script src="/static/pages/PatientDepartments.js"></script>
+<script src="/static/pages/PatientViewDoctor.js"></script>
+<script src="/static/pages/PatientAppointments.js"></script>
+<script src="/static/pages/PatientBookAppointment.js"></script>
+<script src="/static/pages/PatientRescheduleAppointment.js"></script>
+<script src="/static/pages/PatientAppointmentHistory.js"></script>
+
+
+<!-- Error Pages -->
+<script src="/static/pages/AccessDenied.js"></script>
+
+<!-- Router -->
+<script src="/static/utils/router.js"></script>
+
+<script>
+new Vue({
+  router: window.router
+}).$mount('#app')
+</script>
+
+</body>
+</html>

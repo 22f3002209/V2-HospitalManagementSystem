@@ -1,0 +1,290 @@
+/* ======================================
+GLOBAL STYLES
+====================================== */
+
+body {
+    background-color: #f5f6f8;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+h1, h2, h3, h4 {
+    font-weight: 600;
+}
+
+.container {
+    margin-top: 30px;
+}
+
+/* ======================================
+NAVBAR
+====================================== */
+
+.navbar,
+.admin-navbar,
+.doctor-navbar,
+.patient-navbar {
+    background: #1f2429;
+    padding: 10px 20px;
+}
+
+.navbar-brand,
+.navbar-title {
+    color: white !important;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.navbar a {
+    color: #ddd !important;
+}
+
+.navbar a:hover {
+    color: white !important;
+}
+
+.navbar .btn-danger {
+    padding: 5px 12px;
+}
+
+/* ======================================
+DASHBOARD CARDS
+====================================== */
+
+.dashboard-card {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #e3e3e3;
+    transition: 0.2s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+.dashboard-card h3 {
+    font-size: 26px;
+    margin-top: 10px;
+}
+
+.dashboard-card .btn {
+    margin-top: 10px;
+}
+
+/* ======================================
+GENERAL CARDS
+====================================== */
+
+.card {
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.card-header {
+    background: #f1f3f5;
+    font-weight: 600;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* ======================================
+TABLE STYLES
+====================================== */
+
+.table {
+    background: white;
+}
+
+.table thead {
+    background: #e9ecef;
+    font-weight: 600;
+}
+
+.table th {
+    font-size: 14px;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* ======================================
+BADGES
+====================================== */
+
+.badge {
+    font-size: 12px;
+    padding: 6px 10px;
+}
+
+.badge.bg-success {
+    background-color: #28a745 !important;
+}
+
+.badge.bg-danger {
+    background-color: #dc3545 !important;
+}
+
+.badge.bg-warning {
+    background-color: #ffc107 !important;
+    color: black;
+}
+
+/* ======================================
+BUTTONS
+====================================== */
+
+.btn {
+    border-radius: 6px;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+}
+
+.btn-info {
+    color: white;
+}
+
+.btn-warning {
+    color: black;
+}
+
+.btn-dark {
+    background-color: #343a40;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+}
+
+/* ======================================
+PROFILE / HISTORY PAGES
+====================================== */
+
+.profile-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.profile-card p {
+    margin-bottom: 10px;
+}
+
+/* ======================================
+SEARCH BAR
+====================================== */
+
+.search-bar {
+    max-width: 250px;
+}
+
+.search-bar input {
+    border-radius: 20px;
+}
+
+/* ======================================
+HOME PAGE
+====================================== */
+
+.home-hero {
+    background: white;
+    padding: 60px 40px;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.home-hero h1 {
+    font-size: 42px;
+}
+
+.home-hero p {
+    font-size: 18px;
+    color: #666;
+}
+
+.feature-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.feature-card:hover {
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+/* ======================================
+FORMS
+====================================== */
+
+form {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.form-control {
+    border-radius: 6px;
+}
+
+.form-label {
+    font-weight: 500;
+}
+
+/* ======================================
+APPOINTMENT HISTORY CARDS
+====================================== */
+
+.history-card {
+    border-left: 4px solid #0d6efd;
+    padding: 20px;
+    border-radius: 8px;
+    background: white;
+    margin-bottom: 15px;
+}
+
+/* ======================================
+SPACING UTILITIES
+====================================== */
+
+.section {
+    margin-top: 30px;
+}
+
+.section-title {
+    margin-bottom: 20px;
+}
+
+/* ======================================
+RESPONSIVE
+====================================== */
+
+@media (max-width: 768px) {
+
+    .home-hero h1 {
+        font-size: 28px;
+    }
+
+    .dashboard-card {
+        margin-bottom: 15px;
+    }
+
+    .table {
+        font-size: 13px;
+    }
+}

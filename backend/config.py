@@ -1,3 +1,4 @@
+import os
 from celery.schedules import crontab
 
 
@@ -56,7 +57,7 @@ class CeleryConfig:
 class LocalDevelopmentConfig(Config):
 
     DEBUG = True
-    SECRET_KEY = "supersecretkey"
+    SECRET_KEY = os.environ.get("SECRET_KEY", "dev-only-key")
 
     SQLALCHEMY_DATABASE_URI = "sqlite:///instance/database.sqlite3"
 
@@ -66,6 +67,6 @@ class LocalDevelopmentConfig(Config):
     MAIL_USE_TLS = True
 
     MAIL_USERNAME = "hmsprojectv2@gmail.com"
-    MAIL_PASSWORD = "thhh sdzg meay esze"
+    MAIL_PASSWORD = os.environ.get("MAIL_PASSWORD")
 
     MAIL_DEFAULT_SENDER = "hmsprojectv2@gmail.com"

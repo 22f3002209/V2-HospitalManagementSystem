@@ -36,7 +36,6 @@ app.config.from_object(LocalDevelopmentConfig)
 
 app.config["SQLALCHEMY_DATABASE_URI"] = f"sqlite:///{os.path.join(instance_path, 'database.sqlite3')}"
 app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
-app.config["SECRET_KEY"] = "supersecretkey"
 
 # Redis cache configuration
 app.config.update({
